@@ -48,9 +48,9 @@ This curated list contains 22 awesome open-source projects with a total of 43K s
 
 _If you can think of a more appropriate category for the items below, PRs welcome!_
 
-<details><summary><b><a href="https://github.com/pallets-eco/flask-admin">flask-admin</a></b> (🥇34 ·  ⭐ 6.1K · 📈) - Simple and extensible administrative interface framework for.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/pallets-eco/flask-admin">flask-admin</a></b> (🥇34 ·  ⭐ 6.1K) - Simple and extensible administrative interface framework for Flask. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/pallets-eco/flask-admin) (👨‍💻 400 · 🔀 1.6K · 📥 1.3K · 📦 33K · 📋 1.5K - 5% open · ⏱️ 02.12.2026):
+- [GitHub](https://github.com/pallets-eco/flask-admin) (👨‍💻 400 · 🔀 1.6K · 📥 1.4K · 📦 33K · 📋 1.5K - 5% open · ⏱️ 08.12.2026):
 
 	```
 	git clone https://github.com/pallets-eco/flask-admin
@@ -58,7 +58,7 @@ _If you can think of a more appropriate category for the items below, PRs welcom
 </details>
 <details><summary><b><a href="https://github.com/smithyhq/sqladmin">sqladmin</a></b> (🥇26 ·  ⭐ 2.9K) - SQLAlchemy Admin for FastAPI and Starlette. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/smithyhq/sqladmin) (👨‍💻 110 · 🔀 300 · 📦 2K · 📋 330 - 12% open · ⏱️ 20.09.2026):
+- [GitHub](https://github.com/smithyhq/sqladmin) (👨‍💻 120 · 🔀 310 · 📦 2K · 📋 340 - 10% open · ⏱️ 09.12.2026):
 
 	```
 	git clone https://github.com/aminalaee/sqladmin
@@ -74,7 +74,7 @@ _If you can think of a more appropriate category for the items below, PRs welcom
 </details>
 <details><summary><b><a href="https://github.com/jowilf/starlette-admin">starlette-admin</a></b> (🥈25 ·  ⭐ 1.1K) - Fast, beautiful and extensible administrative interface.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/jowilf/starlette-admin) (👨‍💻 38 · 🔀 100 · 📦 1.1K · 📋 290 - 8% open · ⏱️ 22.11.2026):
+- [GitHub](https://github.com/jowilf/starlette-admin) (👨‍💻 38 · 🔀 100 · 📦 1.1K · 📋 290 - 9% open · ⏱️ 22.11.2026):
 
 	```
 	git clone https://github.com/jowilf/starlette-admin
@@ -96,6 +96,14 @@ _If you can think of a more appropriate category for the items below, PRs welcom
 	git clone https://github.com/benavlabs/crudadmin
 	```
 </details>
+<details><summary><b><a href="https://github.com/vsdudakov/fastadmin">fastadmin</a></b> (🥈18 ·  ⭐ 340 · 📈) - Easy-to-use admin dashboard (admin panel) for FastAPI, Flask and.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+
+- [GitHub](https://github.com/vsdudakov/fastadmin) (👨‍💻 10 · 🔀 36 · 📦 59 · ⏱️ 09.12.2026):
+
+	```
+	git clone https://github.com/vsdudakov/fastadmin
+	```
+</details>
 <details><summary><b><a href="https://github.com/jet-admin/jet-bridge">jet-bridge</a></b> (🥉17 ·  ⭐ 1.8K) - Jet Admin No-code Business App builder. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/jet-admin/jet-bridge) (👨‍💻 4 · 🔀 160 · 📋 28 - 42% open · ⏱️ 30.11.2026):
@@ -112,15 +120,7 @@ _If you can think of a more appropriate category for the items below, PRs welcom
 	git clone https://github.com/amisadmin/fastapi-amis-admin
 	```
 </details>
-<details><summary><b><a href="https://github.com/vsdudakov/fastadmin">fastadmin</a></b> (🥉17 ·  ⭐ 340) - Easy-to-use admin dashboard (admin panel) for FastAPI, Flask and.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
-
-- [GitHub](https://github.com/vsdudakov/fastadmin) (👨‍💻 9 · 🔀 35 · 📦 59 · 📋 94 - 1% open · ⏱️ 03.11.2026):
-
-	```
-	git clone https://github.com/vsdudakov/fastadmin
-	```
-</details>
-<details><summary><b><a href="https://github.com/piccolo-orm/piccolo_admin">piccolo_admin</a></b> (🥉16 ·  ⭐ 470 · 📉) - A powerful web admin for your database. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/piccolo-orm/piccolo_admin">piccolo_admin</a></b> (🥉16 ·  ⭐ 470) - A powerful web admin for your database. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/piccolo-orm/piccolo_admin) (👨‍💻 23 · 🔀 47 · 📋 180 - 16% open · ⏱️ 19.06.2026):
 
@@ -168,9 +168,9 @@ _If you can think of a more appropriate category for the items below, PRs welcom
 
 _Projects that reskin or extend Django's built-in admin rather than providing a standalone admin panel._
 
-<details><summary><b><a href="https://github.com/farridav/django-jazzmin">django-jazzmin</a></b> (🥇30 ·  ⭐ 1.9K · 📈) - Jazzy theme for Django. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/farridav/django-jazzmin">django-jazzmin</a></b> (🥇31 ·  ⭐ 1.9K · 📈) - Jazzy theme for Django. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/farridav/django-jazzmin) (👨‍💻 86 · 🔀 320 · 📦 18K · 📋 320 - 11% open · ⏱️ 04.12.2026):
+- [GitHub](https://github.com/farridav/django-jazzmin) (👨‍💻 86 · 🔀 320 · 📦 18K · 📋 330 - 1% open · ⏱️ 08.12.2026):
 
 	```
 	git clone https://github.com/farridav/django-jazzmin
@@ -178,15 +178,15 @@ _Projects that reskin or extend Django's built-in admin rather than providing a 
 </details>
 <details><summary><b><a href="https://github.com/unfoldadmin/django-unfold">django-unfold</a></b> (🥈29 ·  ⭐ 3.8K) - Modern Django Admin. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/unfoldadmin/django-unfold) (👨‍💻 79 · 🔀 380 · 📦 2.1K · 📋 760 - 0% open · ⏱️ 02.12.2026):
+- [GitHub](https://github.com/unfoldadmin/django-unfold) (👨‍💻 78 · 🔀 380 · 📦 2.1K · 📋 760 - 0% open · ⏱️ 10.12.2026):
 
 	```
 	git clone https://github.com/unfoldadmin/django-unfold
 	```
 </details>
-<details><summary><b><a href="https://github.com/fabiocaccamo/django-admin-interface">django-admin-interface</a></b> (🥈26 ·  ⭐ 2K · 📉) - djangos default admin interface with superpowers -.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/fabiocaccamo/django-admin-interface">django-admin-interface</a></b> (🥈28 ·  ⭐ 2K · 📈) - djangos default admin interface with superpowers -.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/fabiocaccamo/django-admin-interface) (👨‍💻 46 · 🔀 190 · 📦 5.3K · 📋 220 - 5% open · ⏱️ 26.11.2026):
+- [GitHub](https://github.com/fabiocaccamo/django-admin-interface) (👨‍💻 48 · 🔀 190 · 📦 5.3K · 📋 220 - 3% open · ⏱️ 07.12.2026):
 
 	```
 	git clone https://github.com/fabiocaccamo/django-admin-interface
@@ -194,13 +194,13 @@ _Projects that reskin or extend Django's built-in admin rather than providing a 
 </details>
 <details><summary><b><a href="https://github.com/otto-torino/django-baton">django-baton</a></b> (🥉24 ·  ⭐ 1K) - A cool, modern and responsive django admin application based on.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/otto-torino/django-baton) (👨‍💻 21 · 🔀 98 · 📥 9 · 📦 470 · ⏱️ 03.12.2026):
+- [GitHub](https://github.com/otto-torino/django-baton) (👨‍💻 21 · 🔀 98 · 📥 33 · 📦 470 · ⏱️ 10.12.2026):
 
 	```
 	git clone https://github.com/otto-torino/django-baton
 	```
 </details>
-<details><summary><b><a href="https://github.com/sehmaschine/django-grappelli">django-grappelli</a></b> (🥉23 ·  ⭐ 4K · 📉) - A jazzy skin for the Django Admin-Interface (official.. <code>❗Unlicensed</code></summary>
+<details><summary><b><a href="https://github.com/sehmaschine/django-grappelli">django-grappelli</a></b> (🥉23 ·  ⭐ 4K) - A jazzy skin for the Django Admin-Interface (official.. <code>❗Unlicensed</code></summary>
 
 - [GitHub](https://github.com/sehmaschine/django-grappelli) (👨‍💻 93 · 🔀 630 · 📦 6.9K · 📋 750 - 0% open · ⏱️ 16.10.2026):
 
@@ -210,7 +210,7 @@ _Projects that reskin or extend Django's built-in admin rather than providing a 
 </details>
 <details><summary><b><a href="https://github.com/geex-arts/django-jet">django-jet</a></b> (🥉22 ·  ⭐ 3.6K · 💤) - Modern responsive template for the Django admin interface.. <code><a href="http://bit.ly/3pwmjO5">❗️AGPL-3.0</a></code></summary>
 
-- [GitHub](https://github.com/geex-arts/django-jet) (👨‍💻 29 · 🔀 650 · 📦 3.4K · 📋 350 - 62% open · ⏱️ 26.11.2025):
+- [GitHub](https://github.com/geex-arts/django-jet) (👨‍💻 29 · 🔀 650 · 📦 3.4K · 📋 350 - 61% open · ⏱️ 26.11.2025):
 
 	```
 	git clone https://github.com/geex-arts/django-jet
